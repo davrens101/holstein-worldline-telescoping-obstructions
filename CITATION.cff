@@ -4,10 +4,10 @@ title: 'Replay supplement for Worldline-cluster, annealed-spectral, and telescop
 authors:
 - family-names: Rens
   given-names: Davis
-  affiliation: SuperMatics Inc.
+  affiliation: SuperMatics (acquired 2026)
   orcid: 'https://orcid.org/0000-0001-5839-5197'
 doi: 10.5281/zenodo.24425679
-url: https://supermatics.io/research/worldline-telescoping-ceiling-obstructions
+url: https://doi.org/10.5281/zenodo.24425677
 version: 1.0.0
 date-released: 2026-11-21
 license: Apache-2.0
@@ -29,7 +29,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24425677
@@ -40,7 +40,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24419885
@@ -50,7 +50,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24415833
@@ -60,7 +60,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24414616
@@ -70,7 +70,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24413070
@@ -80,7 +80,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24410350
@@ -90,7 +90,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24406996
@@ -100,7 +100,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24384373
@@ -110,7 +110,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24380128
@@ -120,7 +120,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24374043
@@ -130,7 +130,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24380829
@@ -140,7 +140,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24374032
@@ -150,7 +150,7 @@ references:
   authors:
   - family-names: Rens
     given-names: Davis
-    affiliation: SuperMatics Inc.
+    affiliation: SuperMatics (acquired 2026)
     orcid: 'https://orcid.org/0000-0001-5839-5197'
   year: 2026
   doi: 10.5281/zenodo.24372238
