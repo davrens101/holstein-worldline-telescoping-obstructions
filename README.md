@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24425677>
-
 # Worldline-cluster, annealed-spectral, and telescoping obstructions to a phonon-frequency pairing ceiling in the Holstein model
+
+Follow the exact examples showing where worldline and telescoping methods fail to give a phonon-frequency pairing ceiling.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B run_all.py)`.
+
 Research record: [Worldline-cluster, annealed-spectral, and telescoping obstructions to a phonon-frequency pairing ceiling in the Holstein model](https://doi.org/10.5281/zenodo.24425677).
 
 Davis Rens, SuperMatics (acquired 2026), [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)
@@ -176,3 +177,7 @@ split; the full Apache-2.0 text follows.
 AI tools were used for drafting, calculation and checking under D. Rens' direction and review,
 and separate AI systems carried out independent reviews of the argument and of the replay
 scripts, whose comments led to several corrections. This preprint has not been peer reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
